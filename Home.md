@@ -1,0 +1,7 @@
+![LeanHRPT logo](https://i.ibb.co/sFsw2v1/logo-main.png)
+
+LeanHRPT Decode is an easy to use utility for decoding and processing image data from remote sensing satellites. See the [Usage](https://github.com/Xerbo/LeanHRPT-Decode/wiki/Usage) page for quick start instructions.
+
+In addition to basic decoding and false color image output, LeanHRPT provides a suite of additional functions enabling its user to fully utilize the satellite data. This includes features such as real-time image preview, an easy to use and understand GUI, pre-compiled builds for Windows and Linux, compatibility with other HRPT software, as well as better data yield and integrity when the full LeanHRPT process is used for radio signal demodulation and decoding.
+
+LeanHRPT Decode also comes with [tinyexpr](https://github.com/codeplea/tinyexpr) support, allowing for completely custom image processing and composite definitions without having to compile the program again. Combined with a real-time preview, it enables fast and easy experimentation with different image processing methods and gives the user a unique opportunity to tweak the image output to their own preference. You can read more about this feature specifically on the [Presets](https://github.com/Xerbo/LeanHRPT-Decode/wiki/Presets) page.
