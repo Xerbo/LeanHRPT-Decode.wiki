@@ -56,4 +56,4 @@ LeanHRPT-Decode provides multiple ways of saving the decoded and processed image
 
 * **Save current image** saves the data currently being displayed in the preview into an image file on the hard drive. This includes its rotation and equalisation method being applied.
 * **Save current image (corrected)** does the same as the method above, however before writing on the disk it adjusts the horizontal dimension of the image so that the Earth's curvature is compensated for. This removes the "squished" edges of the image at the expense of bigger file size and apparent detail loss in the affected areas.
-* **Save all channels** saves each imager channel into and individual black and white image file into a selected directory, applying only equalisation and rotation settings. This can be useful when processing in different a software is desired.
+* **Save all channels** saves each imager channel into and individual black and white image file into a selected directory, applying only equalisation and rotation settings. This can be useful when processing in a different software is desired.
