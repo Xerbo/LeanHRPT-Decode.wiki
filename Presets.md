@@ -71,7 +71,7 @@ NOAA/POES, Meteor-M, MetOp, FengYun-3;
 
 ## NDVI+NIR - Normalized Difference Vegetation Index + False color Near-Infrared
 
-Combines the result of the NDVI expression with NIR false color to provide an image that is better to "look at". The normally green vegetated areas of NIR are exaggerated based on the NDVI formula. Note that this is mainly for informative purposes and not very useful for actual NDVI measurements.
+Combines the result of the NDVI expression with NIR false color to provide an image that is better to "look at". The normally green vegetated areas of NIR are exaggerated based on the NDVI formula. Note that this is mainly for informative and aesthetic purposes and not very useful for actual NDVI measurements.
 
 NOAA/POES, MetOp;  
 `rgb(ch2,max(ch2,0.2+((ch2-ch1)/(ch2+ch1))),ch1)`
