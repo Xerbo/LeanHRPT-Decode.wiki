@@ -26,7 +26,7 @@ The preview can be rotated by 180° by selecting "Flip" in the "Options" tab. Th
 
 ### Equalisation
 
-By default no brightness equalisation is applied to the image. Depending on the satellite and band/composite currently being displayed, this can lead to the preview being very dim and/or lacking contrast.
+By default, no brightness equalisation is applied to the image. Depending on the satellite and band/composite currently being displayed, this can lead to the preview being very dim and/or lacking contrast.
 
 The equalisation type being applied can be changed in the "Equalisation" box, located in the bottom-left corner of the GUI, above the "Zoom" selector. There are three types of equalisation currently available;
 
