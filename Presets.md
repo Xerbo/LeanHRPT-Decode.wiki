@@ -8,7 +8,7 @@ This page will focus on describing the default presets included with LeanHRPT. T
 
 ## NIR - False color Near-Infrared
 
-The NIR preset maps a visible red and a near-infrared band into an RGB composite. As it is applicable to all four satellite types, it is often considered to be the default false color composite for HRPT _(and LRPT)_.
+The NIR preset maps a visible red and a near-infrared band into an RGB composite. As it is applicable to all four HRPT satellite types, it is often considered to be the default false color composite for HRPT _(and LRPT)_.
 
 NOAA/POES, Meteor-M, MetOp, FengYun-3;  
 `rgb(ch2, ch2, ch1)`
