@@ -2,6 +2,12 @@
 
 # Usage
 
+## Getting LeanHRPT
+
+You can get the latest version of LeanHRPT from the [releases tab](https://github.com/Xerbo/LeanHRPT-Decode/releases).
+
+Linux releases are packaged as AppImages and can be run on most distributions by simply opening the file. Windows releases come as a zip archive which, after extraction, can be run like any other executable.
+
 ## Input file loading
 
 The first step of using LeanHRPT-Decode is loading a supported file. This is done by clicking "Open" in the "File" drop-down menu. It can be a raw binary file demodulated from the satellite's radio signal, or an output file from another compatible software. Current supported file types include;
