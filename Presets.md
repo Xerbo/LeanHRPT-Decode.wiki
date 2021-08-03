@@ -2,7 +2,7 @@
 
 # Presets
 
-Presets in LeanHRPT refer to mathematical expressions constructed using tinyexpr that are used to calculate an output image from a series of different inputs. This gives the user an ability to create images that are more complex than what basic RGB compositing would normally allow without having to further put the data through another software like GIMP or Photoshop.
+Presets in LeanHRPT refer to mathematical expressions constructed using muparser that are used to calculate an output image from a series of different inputs. This gives the user an ability to create images that are more complex than what basic RGB compositing would normally allow without having to further put the data through another software like GIMP or Photoshop.
 
 This page will focus on describing the default presets included with LeanHRPT. To learn about the expression syntax and how to make your own, see the [Custom presets](https://github.com/Xerbo/LeanHRPT-Decode/wiki/Custom_Presets) page.
 
