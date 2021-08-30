@@ -1,0 +1,1 @@
+By default LeanHRPT calibrates all visible channels on NOAA, MetOp and FengYun... TODO
