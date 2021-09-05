@@ -1,4 +1,4 @@
-By default LeanHRPT calibrates all visible channels on NOAA, MetOp and FengYun, currently there is no method of disabling this<sup>[1](#footnotes)</sup>.
+By default LeanHRPT calibrates all visible channels on NOAA, MetOp and FengYun.
 
 ## AVHRR
 
@@ -12,8 +12,4 @@ The VIRR is simply calibrated by doing linear brightness correction.
 
 ## MSU-MR
 
-LeanHRPT does not currently support calibration the MSU-MR's visible channels.
-
----
-#### Footnotes
-1. Putting an empty `calibration.ini` next to the executable will technically disable it.
+LeanHRPT does not currently support calibration of the MSU-MR's visible channels.
