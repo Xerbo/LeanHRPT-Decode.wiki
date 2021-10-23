@@ -20,18 +20,8 @@ sudo apt install gdal-bin
 
 ### Windows
 
-Use the OSGeo4W network installer from [here](https://trac.osgeo.org/osgeo4w/).
-
-## Preparing the pass
-
-While in LeanHRPT save the current image **without correction or flipping** and then click "Save GCP file"
+Use the OSGeo4W network installer from [here](https://trac.osgeo.org/osgeo4w/) (NOTE: the default mirror is *very* slow).
 
 ## Projecting
 
-Included in releases is a small shell (or PS) script to make projecting easier.
-
-```
-./project.XXX PATH_TO_IMAGE.png PATH_TO_POINTS.gcp OUTPUT.tif
-```
-
-(replace XXX with either `sh` or `ps1` depending on if you are on Linux or Windows)
+After loading a file, click on `Tools -> Geoprojector` (if unsure about any options just leave them at their default values) and select a output file, then click start and wait for GDAL to finish.
