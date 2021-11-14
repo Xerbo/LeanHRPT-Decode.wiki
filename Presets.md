@@ -2,57 +2,44 @@
 
 # Presets
 
-Presets in LeanHRPT refer to mathematical expressions constructed using muparser that are used to calculate an output image from a series of different inputs. This gives the user an ability to create images that are more complex than what basic RGB compositing would normally allow without having to further put the data through another software like GIMP or Photoshop.
+Presets in LeanHRPT refer to mathematical expressions evaluated with muparser that are used to calculate RGB values from raw channels. This allows the user to create images that are far more complex than what basic RGB compositing allows without having put the data through another program like GIMP or Photoshop.
 
-This page will focus on describing the default presets included with LeanHRPT. To learn about the expression syntax and how to make your own, see the [Custom presets](https://github.com/Xerbo/LeanHRPT-Decode/wiki/Custom_Presets) page.
+This page will focus on describing the default presets included with LeanHRPT. To learn about the expression syntax and how to make your own; see the [Custom presets](https://github.com/Xerbo/LeanHRPT-Decode/wiki/Custom_Presets) page.
 
 ## NIR - False color Near-Infrared
 
-The NIR preset maps a visible red and a near-infrared band into an RGB composite. As it is applicable to all four HRPT satellite types, it is often considered to be the default false color composite for HRPT.
-
-`rgb(ch2, ch2, ch1)`
+Also known as rgb221, the NIR preset maps a visible red and a near-infrared band into an RGB composite. As it is applicable to all four HRPT satellite types, it is often considered to be the default false color composite for HRPT.
 
 ## SWIR - False color Shortwave-Infrared
 
-Similar to NIR, uses a shortwave-infrared band together with near-infrared and visible red to create an RGB composite. Provides more pleasing land color. A side effect of the SWIR preset is that some clouds gain a cyan tint which may be unwanted.
-
-`rgb(SWIR, ch2, ch1)`
+Also known as rgb321, the SWIR preset usess shortwave-infrared, near-infrared and visible bands to create an RGB composite. Provides more pleasing land color. Although a side effect of SWIR is that clouds gain a toothpaste tint.
 
 ## RGB - Visible light color
 
-Maps three visible light bands of the imager directly onto the according RGB channels of the image.
+(FengYun-3 only)
 
-FengYun-3 only;  
-`rgb(ch1, ch9, ch7)`
+Maps three visible light bands of the imager directly onto the according RGB channels of the image.
 
 ## CSWIR - False color Combined Shortwave-Infrared
 
-Combines the NIR and SWIR composites to keep SWIR's different land distinction while eliminating the cyan cloud tint.
-
-`rgb(max(SWIR,min(ch2,ch1)), ch2, ch1)`
+Combines the NIR and SWIR composites to keep SWIR's nicer land colors while eliminating the toothpaste cloud tint.
 
 ## NCNIR - Natural Color Near-Infrared
 
-Combines NIR together with visible light bands to create a more pleasing image. Provides better landmass contrast than RGB.
+(FengYun-3 only)
 
-FengYun-3 only;  
-`rgb(0.7*ch1+0.3*ch2 , 0.7*ch9+0.3*ch2 , 0.7*ch7+0.3*ch1)`
+Combines NIR together with visible light bands to create a more pleasing image. Provides better land contrast than RGB.
 
 ## NCSWIR - Natural Color Shortwave-Infrared
 
-Combines SWIR together with visible light bands to create a more pleasing image. Provides better landmass contrast than RGB and can be a preferred alternative of NCNIR.
+(FengYun-3 only)
 
-FengYun-3 only;  
-`rgb(0.7*ch1+0.3*(max(ch6,min(ch2,ch1))), 0.8*ch9+0.2*ch2, 0.7*ch7+0.3*ch1)`
+Combines SWIR together with visible light bands to create a more pleasing image. Provides better land contrast than RGB.
 
 ## NDVI - Normalized Difference Vegetation Index
 
-Calculates the vegetation index of the observed land using a visible red band and near-infrared band. The resulting monochrome image indicates denser vegetation as brighter pixels.
-
-`bw((ch2-ch1)/(ch2+ch1))`
+Calculates the vegetation index. The resulting image indicates higher vegetation areas as brighter (-1.0 = black, 1.0 = white).
 
 ## NDVI+NIR - Normalized Difference Vegetation Index + False color Near-Infrared
 
-Combines the result of the NDVI expression with NIR false color to provide an image that is better to "look at". The normally green vegetated areas of NIR are exaggerated based on the NDVI formula. Note that this is mainly for informative and aesthetic purposes and not very useful for actual NDVI measurements.
-
-`rgb(ch2, max(ch2, (ch2-ch1)/(ch2+ch1)), ch1)`
+Combines the NDVI with NIR false color to provide an color image. The normally green vegetated areas of NIR are exaggerated based on how vegetated the land is (Note: this is mainly for informative and aesthetic purposes and not very useful for actual NDVI measurements).
