@@ -13,11 +13,11 @@ Linux releases are packaged as AppImages and can be run on most distributions by
 The first step of using LeanHRPT-Decode is loading some data. This is done by clicking "Open" in the "File" menu. LeanHRPT-Decode supports a large amount of file types, including:
 
 * Raw binary data (from either [LeanHRPT-Demod](https://github.com/Xerbo/LeanHRPT-Demod) ~~or the GNURadio Flowcharts~~ DEPRECATED)
-* VCDUs (from [LeanHRPT-Demod](https://github.com/Xerbo/LeanHRPT-Demod)
+* VCDUs (from [LeanHRPT-Demod](https://github.com/Xerbo/LeanHRPT-Demod))
 * CADUs (from SatDump/etc)
 * raw16
 
-**NOTE**: While you can load files from other software such as SatDump, the length of the images may be shorter in comparison to the full LeanHRPT workflow.
+**NOTE**: While you can load files from other software such as SatDump, the length of the images may be shorter in comparison to using the full LeanHRPT workflow.
 
 After a supported file has been opened, LeanHRPT will begin decoding. The time required will vary depending on the file type and hardware, although normally takes under 5 seconds on a decent computer.
 
@@ -34,15 +34,15 @@ Once a file has been opened, a preview of the first channel will show. You can s
 
 By default, no equalization is applied to the image, but can be easily selected.
 
-The equalisation type being applied can be changed in the "Equalisation" box, located in the bottom-left corner of the GUI, above the "Zoom" selector. There are three types of equalisation currently available;
+The equalization type being applied can be changed in the "Equalization" box, located in the bottom-left corner of the GUI, above the "Zoom" selector. There are three types of equalization currently available;
 
 * **None** - The image is displayed as is.
 * **Stretch** - The dynamic range of the image is "stretched" to the full 16 bit dynamic range of the output.
-* **Histogram** - Histogram equalisation, flattens the histogram of the image ([read more on Wikipedia](https://en.wikipedia.org/wiki/Histogram_equalization))
+* **Histogram** - Histogram equalization, flattens the histogram of the image ([read more on Wikipedia](https://en.wikipedia.org/wiki/Histogram_equalization))
 
 ### Compositing
 
-Creates a color image by directly mapping the satellites channels to the RGB channels of the image. Some common mappings include:
+Creates a color image by directly mapping the satellite's channels to the RGB channels of the image. Some common mappings include:
 
  - rgb221
  - rgb321
@@ -56,7 +56,7 @@ Presets are used for advanced compositing of channels, LeanHRPT-Decode includes 
 
 LeanHRPT-Decode can save in 5 formats: PNG, JPEG, WebP, TIFF and GeoTIFF (if GDAL is installed)
 
-* **Save current image** Saves the image currently being displayed.
-* **Save current image (corrected)** Saves the image currently being displayed but *corrected* for earth curvature.
-* **Save all channels** Saves each channel as an individual file into a folder unequalized.
-* **Save GCP File** Saves a file of ground control points for later georeferencing
+* **Save current image** saves the image currently being displayed.
+* **Save current image (corrected)** saves the image currently being displayed but *corrected* for earth curvature.
+* **Save all channels** saves each channel as an individual file into a folder unequalized.
+* **Save GCP File** saves a file of ground control points for later georeferencing
