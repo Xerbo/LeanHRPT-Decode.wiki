@@ -16,6 +16,7 @@ The first step of using LeanHRPT-Decode is loading some data. This is done by cl
 * VCDUs (from [LeanHRPT-Demod](https://github.com/Xerbo/LeanHRPT-Demod))
 * CADUs (from SatDump/etc)
 * raw16
+* HRP
 
 **NOTE**: While you can load files from other software such as SatDump, the length of the images may be shorter in comparison to using the full LeanHRPT workflow.
 
