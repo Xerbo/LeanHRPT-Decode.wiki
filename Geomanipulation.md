@@ -24,8 +24,8 @@ Use the OSGeo4W network installer from [here](https://trac.osgeo.org/osgeo4w/) (
 
 ## Projecting
 
-After loading a file, click on `Tools -> Geoprojector` (if unsure about any options just leave them at their default values) and select a output file, then click start and wait for GDAL to finish.
+After loading a file, click on `Tools -> Geoprojector` (if unsure about any options just leave them at their default values) and select an output file, then click start and wait for GDAL to finish.
 
 ## Adding a map overlay
 
-After loading a file, click on `Tools -> Map Settings` and select a shapefile ([this](https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-countries/) is a good starting point) after that has completed click on `Map -> Enable Overlay`
+After loading a file, click on `Tools -> Map Settings` and select a shapefile ([this](https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-countries/) is a good starting point). After that has completed, click on `Map -> Enable Overlay`
