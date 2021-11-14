@@ -1,4 +1,4 @@
-The main component of a preset is its "expression", a mathematical formula used to calculate RGB values from individual channels, theses are evaluated by muParser for every pixel.
+The main component of a preset is its "expression" - a mathematical formula used to calculate RGB values from individual channels. These are evaluated by muParser for every pixel.
 
 LeanHRPT provides the expression with the following variables
  - `chX`: the value of channel X, 0.0-1.0
@@ -6,7 +6,7 @@ LeanHRPT provides the expression with the following variables
  - `NIR`: ch2
  - `RED`: ch1
 
-The return value of the expression(s) should be within 0.0 (black) to 1.0 (white) although values outside this range will be clamped, 
+The return value of the expression(s) should be within 0.0 (black) to 1.0 (white) although values outside this range will be clamped.  
 RGB presets can be specified by using 3 expressions separated by commas (i.e. `R, G, B`).
 
 A list of functions supported by muParser can be found [here](http://www.circuitmason.com/getting-started-with-circuit-mason/muparser).
