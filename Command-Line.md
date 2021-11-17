@@ -49,6 +49,11 @@ composite=1,9,7
 equalization=histogram
 brightnessonly=false
 
+[{sat}_{time}_NCSWIR.png]
+sensors=VIRR
+preset=NCSWIR
+equalization=histogram
+
 [{sat}_{time}_MHS_112.png]
 sensors=MHS
 composite=1,1,2
