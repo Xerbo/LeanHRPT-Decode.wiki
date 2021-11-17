@@ -1,1 +1,62 @@
-TODO
+Quick start:
+
+```
+./LeanHRPT-Decode -i composite_def.ini MetOp-C.vcdu
+```
+
+By default LeanHRPT will not generate any output, as it is missing the composite definition file...
+
+## Composite Definitions
+
+A composite definition file is an Ini file which contains a list of images to be created and how to create them. A basic example is as follows:
+
+```ini
+# Can be PNG, JPEG or WebP
+[{sat}_{time}_221.png]
+sensors=AVHRR # This image will only be generated for AVHRR
+composite=2,2,1
+```
+
+A composite definition can have one of three sources: channel, preset or composite.
+
+ - `preset`: the name of the preset
+ - `channel`: the channel number (1-x)
+ - `composite`: comma separated list of channels
+
+Definitions can also have equalization enabled by setting `equalization` to either `stretch` or `histogram`, this can be further controlled with `brightnessonly`.
+
+A more complete example is as follows:
+
+```ini
+[{sat}_{time}_221.png]
+sensors=AVHRR|VIRR|MSU-MR
+composite=2,2,1
+equalization=histogram
+
+[{sat}_{time}_Thermal.png]
+sensors=AVHRR|VIRR|MSU-MR
+channel=4
+equalization=histogram
+
+[{sat}_{time}_RGB.png]
+sensors=VIRR
+composite=1,9,7
+equalization=histogram
+
+[{sat}_{time}_RGB2.png]
+sensors=VIRR
+composite=1,9,7
+equalization=histogram
+brightnessonly=false
+
+[{sat}_{time}_MHS_112.png]
+sensors=MHS
+composite=1,1,2
+equalization=histogram
+
+[{sat}_{time}_MHS_345.png]
+sensors=MHS
+composite=3,4,5
+equalization=histogram
+brightnessonly=false
+```
