@@ -8,7 +8,7 @@ By default LeanHRPT will not generate any output, as it is missing the composite
 
 ## Composite Definitions
 
-A composite definition file is an Ini file which contains a list of images to be created and how to create them. A basic example is as follows:
+A composite definition file is an Ini file which contains a list of images to be created and how to create them. An example is as follows:
 
 ```ini
 # Can be PNG, JPEG or WebP
@@ -24,6 +24,12 @@ A composite definition can have one of three sources: channel, preset or composi
  - `composite`: comma separated list of channels
 
 Definitions can also have equalization enabled by setting `equalization` to either `stretch` or `histogram`, this can be further controlled with `brightnessonly`.
+
+There are some sane default values in place to reduce the required length of the file, these are as follows:
+
+ - `equalization`: set to `none` by default
+ - `brightnessonly`: set to `true` by default
+ - `correct`: set to `true` by default
 
 A more complete example is as follows:
 
