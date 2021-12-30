@@ -5,6 +5,7 @@ LeanHRPT provides the expression with the following variables
  - `SWIR`: ch6 on VIRR, ch3 on all other imagers  
  - `NIR`: ch2
  - `RED`: ch1
+ - `sunz`: sun zenith (in radians)
 
 The return value of the expression(s) should be within 0.0 (black) to 1.0 (white) although values outside this range will be clamped.  
 RGB presets can be specified by using 3 expressions separated by commas (i.e. `R, G, B`).
