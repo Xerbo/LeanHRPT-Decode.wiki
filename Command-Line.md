@@ -1,10 +1,10 @@
 Quick start:
 
 ```
-./LeanHRPT-Decode -i composite_def.ini MetOp-C.vcdu
+./LeanHRPT-Decode (-i composite_def.ini) MetOp-C.vcdu
 ```
 
-By default LeanHRPT will not generate any output, as it is missing the composite definition file...
+By default LeanHRPT will generate a sane set of images (visible and thermal) but can be customised with a composite definition file.
 
 ## Composite Definitions
 
