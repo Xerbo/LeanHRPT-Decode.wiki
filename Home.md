@@ -8,10 +8,6 @@ Presets are evaluated with [muparser](https://github.com/beltoforion/muparser), 
 
 ## FAQ
 
-### Why hasn't it made my old passes longer?
-
-LeanHRPT Decode isn't magic, it can't pull data from where it doesn't exist. The image length improvements come mostly from the demodulator, and is needed to get (the full/any) benefits.
-
 ### Why doesn't projection work
 
 See [Geomanipulation](https://github.com/Xerbo/LeanHRPT-Decode/wiki/Geomanipulation#installing-gdal)
