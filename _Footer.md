@@ -1,1 +1,1 @@
-![Meteor Image](https://i.ibb.co/tDKcgbb/Untitled.png)
+All wiki content licensed under CC BY-SA 4.0 unless otherwise specified.
