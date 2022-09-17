@@ -5,9 +5,3 @@ LeanHRPT Decode is an easy to use tool for decoding and processing image data fr
 In addition to decoding and basic false color compositing, LeanHRPT provides a suite of additional features enabling users to better utilize the satellite data. This includes features such as calibration of visible channels for more consistent results, geomanipulation (projection and map overlays), a flexible preset system, and a higher sensitivity in comparison with other software.
 
 Presets are evaluated with [muparser](https://github.com/beltoforion/muparser), allowing for custom composites and processing during runtime without the need to (re)compile the program. Combined with a real-time preview, it enables fast and easy experimentation with different advanced compositing methods and gives the user a unique opportunity to tweak the image to their own preference. You can read more about this feature on the [Presets](https://github.com/Xerbo/LeanHRPT-Decode/wiki/Presets) page.
-
-## FAQ
-
-### Why doesn't projection work
-
-See [Geomanipulation](https://github.com/Xerbo/LeanHRPT-Decode/wiki/Geomanipulation#installing-gdal)
