@@ -4,18 +4,8 @@ After loading a file, click on `Geo -> Map Shapefile` and select a shapefile ([t
 
 # Projecting
 
-While LeanHRPT doesn't have the ability to project passes passes itself, it can through GDAL. To use this simply go to `Geo -> Projector` select an output file and click `Start`
+LeanHRPT now contains a built in projector, to use it select go to `Geo -> Projector`. Map overlay settings are synced from the main window.
 
-## Installing GDAL
+## Further processing
 
-(if you already have GDAL installed you can obviously skip this part)
-
-### Linux
-
-```
-sudo apt install gdal-bin
-```
-
-### Windows
-
-Use the OSGeo4W network installer from [here](https://trac.osgeo.org/osgeo4w/) (NOTE: the default mirror is *very* slow).
+When outputting Equidistant images LeanHRPT will also write a .wld file, which allows the image to be futher manipulated in other GIS software such as GDAL or QGIS.
