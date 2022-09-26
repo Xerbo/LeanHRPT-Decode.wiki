@@ -1,7 +1,7 @@
-By default, LeanHRPT calibrates all visible channels on NOAA, MetOp and FengYun.
+By default, LeanHRPT calibrates all visible channels on NOAA, MetOp and FengYun and thermal channels on NOAA.
 
  - Calibrated Visible channels represent a range of 0 through 100% albedo with black through white.
- - Calibrated IR channels represents a range of -80 through 80°C with black through white.
+ - Calibrated IR channels represents a range of -100 through 60°C with white through black.
 
 ## AVHRR
 
